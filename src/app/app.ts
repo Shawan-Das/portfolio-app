@@ -1,12 +1,14 @@
-import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { Component } from '@angular/core';
+import { HeaderComponent } from "./components/header/header";
+import { HeroComponent } from "./components/hero/hero";
+import { TabsComponent } from "./components/tabs/tabs";
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
   templateUrl: './app.html',
-  styleUrl: './app.scss'
+  styleUrls: ['./app.scss'],
+  imports: [HeaderComponent, HeroComponent, TabsComponent]
 })
 export class App {
-  protected readonly title = signal('portfolio-app');
+  title = 'portfolio-app';
 }

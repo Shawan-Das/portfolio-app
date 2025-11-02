@@ -1,0 +1,26 @@
+<div class="skills-container">
+  <div class="row g-4">
+    <div 
+      *ngFor="let category of skillCategories; let i = index" 
+      class="col-lg-6"
+      [style.animation-delay.s]="i * 0.1">
+      
+      <div class="card-custom skill-category-card">
+        <div class="category-header">
+          <div class="category-icon">
+            <i [class]="'bi ' + category.icon"></i>
+          </div>
+          <h3 class="category-title">{{ category.category }}</h3>
+        </div>
+
+        <div class="skills-tags">
+          <span 
+            *ngFor="let skill of category.skills" 
+            class="skill-tag">
+            {{ skill }}
+          </span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

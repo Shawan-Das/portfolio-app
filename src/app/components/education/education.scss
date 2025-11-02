@@ -1,0 +1,156 @@
+.education-container {
+  animation: fadeInUp 0.6s ease-out;
+}
+
+.education-card {
+  animation: slideInRight 0.6s ease-out;
+  
+  &:not(:last-child) {
+    margin-bottom: 1.5rem;
+  }
+}
+
+.education-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.education-icon {
+  width: 60px;
+  height: 60px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #7c3aed, #3b82f6);
+  border-radius: 12px;
+  
+  i {
+    font-size: 1.8rem;
+    color: white;
+  }
+}
+
+.education-info {
+  flex: 1;
+}
+
+.education-degree {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #e5e5e5;
+  margin-bottom: 0.5rem;
+  
+  @media (max-width: 768px) {
+    font-size: 1.25rem;
+  }
+}
+
+.institution-link {
+  display: inline-block;
+  color: #7c3aed;
+  font-weight: 500;
+  font-size: 1.1rem;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  
+  &:hover {
+    color: #3b82f6;
+    transform: translateX(3px);
+  }
+}
+
+.institution-name {
+  color: #7c3aed;
+  font-weight: 500;
+  font-size: 1.1rem;
+}
+
+.education-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  
+  @media (max-width: 768px) {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+}
+
+.period-badge,
+.location-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.5rem 1rem;
+  background-color: rgba(59, 130, 246, 0.1);
+  border: 1px solid rgba(59, 130, 246, 0.3);
+  border-radius: 20px;
+  color: #a8a8a8;
+  font-size: 0.9rem;
+  
+  i {
+    color: #3b82f6;
+  }
+}
+
+.education-description {
+  color: #a8a8a8;
+  line-height: 1.8;
+  margin-bottom: 1.5rem;
+  font-size: 1.05rem;
+}
+
+.education-highlights {
+  .highlights-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    
+    li {
+      display: flex;
+      align-items: flex-start;
+      margin-bottom: 0.75rem;
+      color: #a8a8a8;
+      
+      &:last-child {
+        margin-bottom: 0;
+      }
+      
+      .highlight-icon {
+        color: #3b82f6;
+        margin-right: 0.75rem;
+        margin-top: 0.25rem;
+        flex-shrink: 0;
+      }
+      
+      span {
+        flex: 1;
+      }
+    }
+  }
+}
+
+@keyframes slideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

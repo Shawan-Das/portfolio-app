@@ -1,0 +1,38 @@
+<header class="header-custom">
+  <nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container">
+      <a class="navbar-brand" href="#">
+        <i class="bi bi-code-slash brand-icon"></i>
+        <span class="brand-text gradient-text">SHAWAN DAS</span>
+      </a>
+
+      <button 
+        class="navbar-toggler" 
+        type="button" 
+        (click)="toggleMenu()"
+        [attr.aria-expanded]="menuOpen">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" [class.show]="menuOpen">
+        <ul class="navbar-nav ms-auto align-items-center">
+          <li class="nav-item">
+            <a class="nav-link active" href="#home" (click)="closeMenu()">
+              HOME
+            </a>
+          </li>
+          <li class="nav-item">
+            <button class="btn btn-outline-custom ms-lg-3">
+              RESUME
+            </button>
+          </li>
+          <li class="nav-item">
+            <button class="btn btn-icon ms-2">
+              <i class="bi bi-gear-fill"></i>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>

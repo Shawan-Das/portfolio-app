@@ -1,0 +1,53 @@
+<div class="experience-container">
+  <div class="experience-timeline">
+    <div 
+      *ngFor="let exp of experiences; let i = index" 
+      class="timeline-item"
+      [style.animation-delay.s]="i * 0.2">
+      
+      <div class="card-custom experience-card">
+        <div class="experience-header">
+          <div class="experience-title-section">
+            <h3 class="experience-title">{{ exp.title }}</h3>
+            <a 
+              *ngIf="exp.companyUrl" 
+              [href]="exp.companyUrl" 
+              target="_blank"
+              class="company-link">
+              <i class="bi bi-building me-2"></i>
+              {{ exp.company }}
+            </a>
+            <span *ngIf="!exp.companyUrl" class="company-name">
+              <i class="bi bi-building me-2"></i>
+              {{ exp.company }}
+            </span>
+          </div>
+
+          <div class="experience-meta">
+            <div class="period-badge">
+              <i class="bi bi-calendar3 me-2"></i>
+              {{ exp.period }}
+            </div>
+            <div class="location-badge">
+              <i class="bi bi-geo-alt-fill me-2"></i>
+              {{ exp.location }}
+            </div>
+          </div>
+        </div>
+
+        <p class="experience-description">
+          {{ exp.description }}
+        </p>
+
+        <div class="experience-highlights">
+          <ul class="highlights-list">
+            <li *ngFor="let highlight of exp.highlights">
+              <i class="bi bi-check-circle-fill highlight-icon"></i>
+              <span>{{ highlight }}</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

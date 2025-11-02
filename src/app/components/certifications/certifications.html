@@ -1,0 +1,42 @@
+<div class="certifications-container">
+  <div class="row g-4">
+    <div 
+      *ngFor="let cert of certifications; let i = index" 
+      class="col-lg-6"
+      [style.animation-delay.s]="i * 0.1">
+      
+      <div class="card-custom certification-card">
+        <div class="certification-header">
+          <div class="certification-badge">
+            <i class="bi bi-award-fill"></i>
+          </div>
+          
+          <div class="certification-info">
+            <h3 class="certification-title">{{ cert.title }}</h3>
+            <p class="certification-issuer">{{ cert.issuer }}</p>
+          </div>
+        </div>
+
+        <div class="certification-footer">
+          <div class="certification-date">
+            <i class="bi bi-calendar-check me-2"></i>
+            {{ cert.date }}
+          </div>
+
+          <a 
+            *ngIf="cert.credentialUrl"
+            [href]="cert.credentialUrl"
+            target="_blank"
+            class="credential-link">
+            View Credential
+            <i class="bi bi-arrow-up-right ms-1"></i>
+          </a>
+        </div>
+
+        <div *ngIf="cert.credentialId" class="credential-id">
+          <small>Credential ID: {{ cert.credentialId }}</small>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,25 @@
+<section class="tabs-section section-padding">
+  <div class="container">
+    <!-- Tab Navigation -->
+    <ul class="nav nav-tabs-custom mb-5">
+      <li class="nav-item" *ngFor="let tab of tabs">
+        <button
+          class="nav-link"
+          [class.active]="activeTab === tab.id"
+          (click)="setActiveTab(tab.id)">
+          <i [class]="'bi ' + tab.icon + ' me-2'"></i>
+          <span>{{ tab.label }}</span>
+        </button>
+      </li>
+    </ul>
+
+    <!-- Tab Content -->
+    <div class="tab-content fade-in-up">
+      <app-about *ngIf="activeTab === 'about'"></app-about>
+      <app-experience *ngIf="activeTab === 'experience'"></app-experience>
+      <app-education *ngIf="activeTab === 'education'"></app-education>
+      <app-skills *ngIf="activeTab === 'skills'"></app-skills>
+      <app-certifications *ngIf="activeTab === 'certifications'"></app-certifications>
+    </div>
+  </div>
+</section>

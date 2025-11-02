@@ -1,0 +1,51 @@
+<div class="education-container">
+  <div 
+    *ngFor="let edu of educations; let i = index" 
+    class="card-custom education-card"
+    [style.animation-delay.s]="i * 0.2">
+    
+    <div class="education-header">
+      <div class="education-icon">
+        <i class="bi bi-mortarboard-fill"></i>
+      </div>
+      
+      <div class="education-info">
+        <h3 class="education-degree">{{ edu.degree }}</h3>
+        <a 
+          *ngIf="edu.institutionUrl" 
+          [href]="edu.institutionUrl" 
+          target="_blank"
+          class="institution-link">
+          {{ edu.institution }}
+        </a>
+        <span *ngIf="!edu.institutionUrl" class="institution-name">
+          {{ edu.institution }}
+        </span>
+      </div>
+    </div>
+
+    <div class="education-meta">
+      <div class="period-badge">
+        <i class="bi bi-calendar3 me-2"></i>
+        {{ edu.period }}
+      </div>
+      <div class="location-badge">
+        <i class="bi bi-geo-alt-fill me-2"></i>
+        {{ edu.location }}
+      </div>
+    </div>
+
+    <p class="education-description">
+      {{ edu.description }}
+    </p>
+
+    <div class="education-highlights">
+      <ul class="highlights-list">
+        <li *ngFor="let highlight of edu.highlights">
+          <i class="bi bi-star-fill highlight-icon"></i>
+          <span>{{ highlight }}</span>
+        </li>
+      </ul>
+    </div>
+  </div>
+</div>

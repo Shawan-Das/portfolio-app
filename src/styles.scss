@@ -1,1 +1,218 @@
-/* You can add global styles to this file, and also import other style files */
+// Custom Theme Variables - Dark Theme with Purple/Blue Accents
+$primary-purple: #7c3aed;
+$secondary-blue: #3b82f6;
+$accent-violet: #8b5cf6;
+
+// Dark Backgrounds
+$dark-bg: #1a1a1a;
+$card-bg: #2a2a2a;
+$lighter-bg: #3a3a3a;
+$border-color: #3a3a3a;
+
+// Text Colors
+$text-primary: #e5e5e5;
+$text-secondary: #a8a8a8;
+$text-muted: #666666;
+
+// Reset & Base Styles
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: $dark-bg;
+  color: $text-primary;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+// Scrollbar Styling
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: $dark-bg;
+}
+
+::-webkit-scrollbar-thumb {
+  background: $primary-purple;
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: $accent-violet;
+}
+
+// Typography
+h1, h2, h3, h4, h5, h6 {
+  color: $text-primary;
+  font-weight: 600;
+}
+
+a {
+  color: $secondary-blue;
+  text-decoration: none;
+  transition: color 0.3s ease;
+
+  &:hover {
+    color: $primary-purple;
+  }
+}
+
+// Utility Classes
+.text-purple {
+  color: $primary-purple !important;
+}
+
+.text-blue {
+  color: $secondary-blue !important;
+}
+
+.bg-dark-custom {
+  background-color: $dark-bg !important;
+}
+
+.bg-card {
+  background-color: $card-bg !important;
+}
+
+.bg-lighter {
+  background-color: $lighter-bg !important;
+}
+
+.border-custom {
+  border-color: $border-color !important;
+}
+
+// Button Styles
+.btn-primary-custom {
+  background: linear-gradient(135deg, $primary-purple, $secondary-blue);
+  border: none;
+  color: white;
+  padding: 0.75rem 2rem;
+  border-radius: 8px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+
+  &:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba($primary-purple, 0.3);
+  }
+}
+
+.btn-outline-custom {
+  border: 2px solid $primary-purple;
+  color: $primary-purple;
+  background: transparent;
+  padding: 0.75rem 2rem;
+  border-radius: 8px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+
+  &:hover {
+    background: $primary-purple;
+    color: white;
+    transform: translateY(-2px);
+  }
+}
+
+// Card Styles
+.card-custom {
+  background-color: $card-bg;
+  border: 1px solid $border-color;
+  border-radius: 12px;
+  padding: 2rem;
+  transition: all 0.3s ease;
+
+  &:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba($primary-purple, 0.15);
+    border-color: rgba($primary-purple, 0.5);
+  }
+}
+
+// Gradient Text
+.gradient-text {
+  background: linear-gradient(135deg, $primary-purple, $secondary-blue);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+// Section Spacing
+.section-padding {
+  padding: 4rem 0;
+}
+
+// Animation Classes
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in-up {
+  animation: fadeInUp 0.6s ease-out;
+}
+
+// Responsive Typography
+@media (max-width: 768px) {
+  h1 {
+    font-size: 2rem;
+  }
+  
+  h2 {
+    font-size: 1.75rem;
+  }
+  
+  h3 {
+    font-size: 1.5rem;
+  }
+}
+
+// Social Links
+.social-link {
+  width: 45px;
+  height: 45px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: $lighter-bg;
+  border-radius: 10px;
+  color: $text-secondary;
+  transition: all 0.3s ease;
+
+  &:hover {
+    background: linear-gradient(135deg, $primary-purple, $secondary-blue);
+    color: white;
+    transform: translateY(-3px);
+  }
+}
+
+// Skill Tag
+.skill-tag {
+  display: inline-block;
+  background-color: $lighter-bg;
+  color: $text-primary;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  margin: 0.25rem;
+  font-size: 0.9rem;
+  transition: all 0.3s ease;
+  border: 1px solid transparent;
+
+  &:hover {
+    background: linear-gradient(135deg, $primary-purple, $secondary-blue);
+    transform: translateY(-2px);
+    border-color: $primary-purple;
+  }
+}

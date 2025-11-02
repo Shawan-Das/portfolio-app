@@ -1,0 +1,57 @@
+<section class="hero-section section-padding">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <!-- Left Content -->
+      <div class="col-lg-7">
+        <div class="hero-content fade-in-up">
+          <h1 class="hero-title mb-4">
+            I'm a <span class="gradient-text">Software Engineer.</span>
+          </h1>
+
+          <div class="location-badge mb-4">
+            <i class="bi bi-geo-alt-fill text-purple"></i>
+            <span>Dhaka, Bangladesh</span>
+          </div>
+
+          <p class="hero-description mb-3">
+            Software Engineer specializing in scalable backend development.
+            Passionate about clean architecture, efficient system design, and
+            building reliable applications that create meaningful impact.
+          </p>
+
+          <p class="hero-description mb-5">
+            Interested in exploring distributed systems and large-scale software
+            design.
+          </p>
+
+          <!-- Social Links -->
+          <div class="social-links d-flex flex-wrap gap-3">
+            <a 
+              *ngFor="let link of socialLinks" 
+              [href]="link.url"
+              class="social-link"
+              [attr.aria-label]="link.label"
+              target="_blank">
+              <i [class]="'bi ' + link.icon"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Content - Profile Image -->
+      <div class="col-lg-5">
+        <div class="profile-image-wrapper">
+          <div class="profile-image-container">
+            <div class="profile-glow"></div>
+            <div class="profile-image">
+              <!-- Replace this with actual image: <img src="assets/images/profile.jpg" alt="Shawan Das" /> -->
+              <div class="profile-placeholder">
+                <i class="bi bi-person-circle"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
